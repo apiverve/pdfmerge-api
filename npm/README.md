@@ -67,7 +67,7 @@ Pass additional parameters via `options.fields`:
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `urls` | array | A JSON array of 2 to 10 public PDF URLs, merged in order. Or upload the PDFs as multipart files instead |
+| `urls` | array | A JSON array of 2 to 10 public PDF URLs, merged in order; a comma- or newline-separated list also works. Or upload the PDFs as multipart files instead |
 
 ```javascript
 api.executeWithFile('/path/to/file', {
