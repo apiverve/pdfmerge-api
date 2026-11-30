@@ -51,7 +51,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/pdfmerge?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [urls] - A JSON array of 2 to 10 public PDF URLs, merged in order. Or upload the PDFs as multipart files instead
+/// * [urls] - A JSON array of 2 to 10 public PDF URLs, merged in order; a comma- or newline-separated list also works. Or upload the PDFs as multipart files instead
 class PdfmergeClient {
   final String apiKey;
   final String baseUrl;
